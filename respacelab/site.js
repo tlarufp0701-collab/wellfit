@@ -25,7 +25,8 @@
 
     /* 상단 메뉴 */
     if(!document.querySelector('.rsl-nav')){
-      var links=MENU.map(function(m){
+      var guest=(window.IS_GUEST===true||window.IS_GUEST==='Y'||!window.MEMBER_UID);
+      var links=MENU.filter(function(m){ return !(guest&&m[1]==='/live'); }).map(function(m){
         var on=(path===m[1])||(m[1]==='/projects'&&path.indexOf('/project')===0);
         return '<a href="'+m[1]+'"'+(on?' class="on"':'')+'>'+m[0]+'</a>';
       }).join('');
