@@ -29,13 +29,9 @@
       nav.className='rsl-nav'; nav.setAttribute('aria-label','주 메뉴');
       nav.innerHTML='<div class="bar"><a class="logo" href="/" aria-label="공간재생연구소 홈"><img src="'+LOGO+'" alt="Re:Space Lab 공간재생연구소"></a>'+
         '<button class="ham" type="button" aria-label="메뉴 열기"><span></span><span></span><span></span></button>'+
-        '<div class="links">'+links+'<div class="drop"><button class="pbtn" type="button">Partners <span class="arrow">▼</span></button>'+
-        '<div class="menu"><a href="https://www.theinus.co.kr/html/00_main" target="_blank" rel="noopener"><img src="'+INUS+'" alt="inus"></a></div></div></div></div>';
+        '<div class="links">'+links+'</div></div>';
       document.body.appendChild(nav);
       nav.querySelector('.ham').addEventListener('click',function(){ nav.classList.toggle('mopen'); });
-      var drop=nav.querySelector('.drop');
-      drop.querySelector('.pbtn').addEventListener('click',function(e){ e.stopPropagation(); drop.classList.toggle('open'); });
-      document.addEventListener('click',function(e){ if(!drop.contains(e.target)) drop.classList.remove('open'); });
     }
 
     /* 메인: 문의 버튼만 */

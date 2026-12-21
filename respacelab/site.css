@@ -264,3 +264,92 @@ body.rsl-main .section_wrap:not(.rsl-wide){height:calc(100vh - 80px)!important;m
 .rsl .row:before,.rsl .row:after{content:none!important;display:none!important}
 .rsl .media{margin-top:0!important;overflow:visible!important;zoom:normal}
 @media (max-width:768px){.rsl-head .row{flex-direction:column;align-items:flex-start;gap:0;margin-top:28px}.rsl-head .ttl{margin-bottom:14px}.rsl-head .desc{margin-bottom:28px}}
+
+/* ================================================================
+   v2 · 메인과 통일된 톤 (흰 바탕 · 차콜 · 어두운 사진 타이틀)
+   ================================================================ */
+body.rsl-on{background:#fff!important}
+.rsl{background:#fff;color:#1E2225}
+.rsl h1,.rsl h2,.rsl h3,.rsl-lead{font-family:'Pretendard Variable',Pretendard,sans-serif!important;letter-spacing:-0.035em}
+.rsl-eyebrow{font-family:'Pretendard Variable',Pretendard,sans-serif;font-weight:600;letter-spacing:.2em;color:#8C7458!important}
+.rsl-sec h2{font-size:36px;font-weight:700}
+.rsl-lead{font-weight:700}
+.rsl-body,.rsl-pcard p,.rsl-detail-top .sum{color:#5A5F63}
+.rsl-cap,.rsl-gal figcaption,.rsl-card small,.rsl-dl dt,.rsl-pn small{color:#7A7F83}
+.rsl-sec.white{background:#F5F5F3;border:0}
+.rsl-sec.sand{background:#F5F5F3}
+.rsl-sec.dark,.rsl-cta{background:#1E2225}
+.rsl-card,.rsl-info,.rsl-contact .info,.rsl-group{border-color:#E6E6E3!important}
+.rsl-group{border:1px solid #E6E6E3}
+.rsl-dl{border-top-color:#1E2225}
+.rsl-dl dt,.rsl-dl dd,.rsl-year,.rsl-pn{border-color:#E6E6E3!important}
+.rsl-year .y{font-family:'Pretendard Variable',Pretendard,sans-serif;font-weight:300;letter-spacing:-0.02em;color:#1E2225}
+.rsl-step .num{font-family:'Pretendard Variable',Pretendard,sans-serif;font-weight:200;color:rgba(255,255,255,.55)}
+.rsl-quote{font-family:'Pretendard Variable',Pretendard,sans-serif;font-weight:500}
+.rsl-quote span,.rsl-sec.dark .rsl-eyebrow{color:#C8B596!important}
+.rsl-chips span{border-color:#E1E1DE;background:#fff}
+.rsl-info dt{color:#8C7458}
+.rsl-filter button{border-color:#D9D9D6}
+.rsl-filter .cnt b{color:#1E2225}
+.rsl-pcard .meta{color:#8C7458;font-weight:600}
+.rsl-pcard:hover h3,.rsl-pn a.pv:hover b,.rsl-pn a.nx:hover b,.rsl-crumb a:hover{color:#8C7458}
+.rsl-pcard .thumb{background:#EDEDEB}
+.rsl-btn.dark:hover,.rsl-btn.light:hover{background:#8C7458;border-color:#8C7458;color:#fff}
+.rsl-mainfab:hover{background:#1E2225;color:#fff!important}
+body.rsl-on .rsl-wide .widget .btn-primary:hover,body.rsl-on .rsl-wide .form-widget ._input_form_submit:hover{background:#8C7458!important;border-color:#8C7458!important}
+body.rsl-on .rsl-wide .form-widget{border-color:#E6E6E3}
+body.rsl-on .rsl-wide .form-widget .form-control{background:#F7F7F5!important;border-color:#E1E1DE!important}
+body.rsl-on .rsl-wide .form-widget .form-control:focus{border-color:#1E2225!important;background:#fff!important}
+
+/* 상단 메뉴 */
+.rsl-nav{border-bottom-color:#EDEDEB}
+.rsl-nav .links>a{position:relative;color:#3A3F43}
+.rsl-nav .links>a:hover,.rsl-nav .links>a.on{color:#1E2225}
+.rsl-nav .links>a.on:after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:#1E2225}
+
+/* 페이지 타이틀 = 메인처럼 어두운 사진 배경 */
+.rsl-head,.rsl-detail-top{position:relative;background:#1E2225 center/cover no-repeat;color:#fff;border:0;overflow:hidden}
+.rsl-head:before,.rsl-detail-top:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,21,23,.55) 0%,rgba(18,21,23,.72) 100%)}
+.rsl-head>.rsl-inner,.rsl-detail-top>.rsl-inner{position:relative;z-index:1}
+.rsl-head .rsl-inner{min-height:400px;display:flex;flex-direction:column;justify-content:space-between;padding-top:32px}
+.rsl-head .row{margin-top:auto}
+.rsl-head h1{font-size:52px;font-weight:700;color:#fff}
+.rsl-head .ttl{margin-bottom:56px}
+.rsl-head .ttl .rsl-eyebrow,.rsl-detail-top .cat{color:#D8C7A9!important}
+.rsl-head .desc{color:rgba(255,255,255,.82);margin-bottom:56px}
+.rsl-head .rsl-crumb,.rsl-detail-top .rsl-crumb,.rsl-detail-top .bar{color:rgba(255,255,255,.7)}
+.rsl-head .rsl-crumb a:hover,.rsl-detail-top .rsl-crumb a:hover{color:#fff}
+.rsl-detail-top .bar a.back{color:#fff}
+.rsl-detail-top{padding:32px 0 64px}
+.rsl-detail-top h1{color:#fff;font-weight:700}
+.rsl-detail-top .sum{color:rgba(255,255,255,.82)}
+.rsl-detail-top+section .rsl-inner{padding-top:48px}
+.rsl-head .rsl-tabs{margin-bottom:0;align-self:flex-end}
+.rsl-head .rsl-tabs a{color:rgba(255,255,255,.7);padding-bottom:26px}
+.rsl-head .rsl-tabs a.on,.rsl-head .rsl-tabs a:hover{color:#fff;border-bottom-color:#fff}
+.rsl-head .rsl-note span{color:rgba(255,255,255,.75)}
+.rsl[data-page=projects] .rsl-head{background-image:url('https://cdn.jsdelivr.net/gh/tlarufp0701-collab/wellfit@b9707b53f3ccc54c4f39f27f4bfab0f443d5bbe4/respacelab/myongji_01.jpg')}
+.rsl[data-page=company] .rsl-head{background-image:url('https://cdn.jsdelivr.net/gh/tlarufp0701-collab/wellfit@b9707b53f3ccc54c4f39f27f4bfab0f443d5bbe4/respacelab/myongji_03.jpg')}
+.rsl[data-page=live] .rsl-head{background-image:url('https://cdn.jsdelivr.net/gh/tlarufp0701-collab/wellfit@b9707b53f3ccc54c4f39f27f4bfab0f443d5bbe4/respacelab/isaac_01.jpg')}
+.rsl[data-page=contact] .rsl-head{background-image:url('https://cdn.jsdelivr.net/gh/tlarufp0701-collab/wellfit@b9707b53f3ccc54c4f39f27f4bfab0f443d5bbe4/respacelab/myongji_04.jpg')}
+
+/* 페이지 전환을 부드럽게 */
+@keyframes rslIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.rsl-head .rsl-inner,.rsl-detail-top .rsl-inner{animation:rslIn .6s cubic-bezier(.2,.7,.2,1) both}
+@media (prefers-reduced-motion:reduce){.rsl-head .rsl-inner,.rsl-detail-top .rsl-inner{animation:none}}
+
+/* 메인 영상 제목줄 가리기 */
+body.rsl-main .section_wrap:not(.rsl-wide) ._section_vg_wrap{overflow:hidden!important}
+body.rsl-main .section_wrap:not(.rsl-wide) iframe._section_vg{transform:scale(1.2)!important;transform-origin:50% 50%!important;pointer-events:none!important}
+
+@media (max-width:768px){
+ .rsl-head .rsl-inner{min-height:280px;padding-top:20px}
+ .rsl-head h1{font-size:34px}
+ .rsl-head .ttl{margin-bottom:16px}
+ .rsl-head .desc{margin-bottom:32px}
+ .rsl-detail-top{padding:20px 0 40px}
+ .rsl-detail-top h1{font-size:28px}
+ .rsl-sec h2{font-size:28px}
+ .rsl-head .rsl-tabs{align-self:stretch;overflow-x:auto;flex-wrap:nowrap}
+ .rsl-head .rsl-tabs a{padding:0 16px 18px;white-space:nowrap}
+}
