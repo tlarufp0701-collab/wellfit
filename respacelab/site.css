@@ -257,7 +257,7 @@ body.rsl-on .rsl-wide .form-widget ._input_form_submit:hover{background:#B5562F!
 body.rsl-main .section_wrap.rsl-wide{height:0!important;min-height:0!important;overflow:hidden!important;padding:0!important;margin:0!important;border:0!important}
 body.rsl-main{padding-top:80px!important;overflow-x:hidden}
 body.rsl-main .section_wrap:not(.rsl-wide){height:calc(100vh - 80px)!important;min-height:0!important;overflow:hidden}
-@media (max-width:1024px){body.rsl-main .section_wrap:not(.rsl-wide){height:calc(100vh - 64px)!important}}
+@media (max-width:1024px){body.rsl-main{padding-top:64px!important}body.rsl-main .section_wrap:not(.rsl-wide){height:calc(100vh - 64px)!important}}
 
 /* 아임웹 Bootstrap 충돌 방지 */
 .rsl .row{margin-left:0!important;margin-right:0!important}
