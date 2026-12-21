@@ -19,6 +19,10 @@
       var p=el.parentElement; for(var i=0;i<8&&p&&p!==document.body;i++){ if(p.classList&&(p.classList.contains('inside')||p.classList.contains('container')||p.classList.contains('doz_row'))){ p.style.maxWidth='none'; p.style.paddingLeft='0'; p.style.paddingRight='0'; } p=p.parentElement; }
     });
 
+    /* 현장 상세 타이틀 배경 = 대표 사진 */
+    var dt=document.querySelector('.rsl-detail-top');
+    if(dt&&!dt.style.backgroundImage){ var hi=document.querySelector('.rsl-hero img'); if(hi) dt.style.backgroundImage='url("'+hi.getAttribute('src')+'")'; }
+
     /* 상단 메뉴 */
     if(!document.querySelector('.rsl-nav')){
       var links=MENU.map(function(m){
