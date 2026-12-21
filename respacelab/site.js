@@ -2,7 +2,7 @@
   if(window.__rslInit) return; window.__rslInit=true;
   var LOGO='https://cdn.imweb.me/thumbnail/20260322/0015c1d8aa28c.png';
   var INUS='https://cdn.imweb.me/thumbnail/20260507/101f4eee0d63c.png';
-  var MENU=[['GongJaeyeon','/gongjaeyeon'],['Projects','/projects'],['Live Site','/live'],['Contact','/contact']];
+  var MENU=[['GongJaeyeon','/gongjaeyeon'],['Projects','/projects'],['Contact','/contact']];
 
   function ready(fn){ if(document.readyState!=='loading') fn(); else document.addEventListener('DOMContentLoaded',fn); }
 
@@ -25,8 +25,7 @@
 
     /* 상단 메뉴 */
     if(!document.querySelector('.rsl-nav')){
-      var guest=(window.IS_GUEST===true||window.IS_GUEST==='Y'||!window.MEMBER_UID);
-      var links=MENU.filter(function(m){ return !(guest&&m[1]==='/live'); }).map(function(m){
+      var links=MENU.map(function(m){
         var on=(path===m[1])||(m[1]==='/projects'&&path.indexOf('/project')===0);
         return '<a href="'+m[1]+'"'+(on?' class="on"':'')+'>'+m[0]+'</a>';
       }).join('');
