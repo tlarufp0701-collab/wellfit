@@ -8,6 +8,8 @@ body.rsl-on #doz_footer_wrap,body.rsl-on #doz_footer,body.rsl-on #custom-header,
 body.rsl-on{padding-top:80px!important;background:#F5F3EF!important}
 body.rsl-on.rsl-main{background:#22272A!important}
 .rsl-wide,.rsl-wide .inside,.rsl-wide .section_wrap{padding-left:0!important;padding-right:0!important;max-width:none!important}
+body.rsl-on .section_wrap.rsl-wide{padding-top:0!important;padding-bottom:0!important;border:0!important}
+body.rsl-on .rsl-wide .doz_row,body.rsl-on .rsl-wide .widget,body.rsl-on .rsl-wide .col-dz{padding-top:0!important;padding-bottom:0!important;margin:0!important}
 
 /* ---------- 공통 ---------- */
 .rsl,.rsl *{box-sizing:border-box}

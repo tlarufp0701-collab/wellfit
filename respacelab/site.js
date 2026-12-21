@@ -49,7 +49,7 @@
       /* 푸터 */
       var ft=document.createElement('footer'); ft.className='rsl-foot';
       ft.innerHTML='<div class="rsl-inner"><div><b class="n">주식회사 공간재생연구소</b>대표이사 이영제 · 사업자등록번호 439-87-03088<br>서울특별시 강동구 양재대로81길 69, 4층 (성내동, 성현빌딩)<br>E. <a href="mailto:info@respacelab.com">info@respacelab.com</a><br>© RE:SPACE LAB. All rights reserved.</div>'+
-        '<div class="r"><a class="tel" href="tel:0269531458">02-6953-1458</a><nav aria-label="하단 메뉴"><a href="/contact">상담문의</a><a href="/policy">이용약관</a><a href="/privacy"><b>개인정보처리방침</b></a></nav></div></div>';
+        '<div class="r"><a class="tel" href="tel:0269531458">02-6953-1458</a><nav aria-label="하단 메뉴"><a href="/contact">상담문의</a><a href="/?mode=policy">이용약관</a><a href="/?mode=privacy"><b>개인정보처리방침</b></a></nav></div></div>';
       var anchor=document.getElementById('doz_footer_wrap');
       if(anchor&&anchor.parentNode) anchor.parentNode.insertBefore(ft,anchor); else document.body.appendChild(ft);
     }
