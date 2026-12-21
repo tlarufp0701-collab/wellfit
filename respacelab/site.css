@@ -241,3 +241,14 @@ body.rsl-on .rsl-wide .widget .btn-primary,body.rsl-on .rsl-wide .widget ._write
 body.rsl-on .rsl-wide .widget .btn-primary:hover{background:#B5562F!important;border-color:#B5562F!important}
 body.rsl-on .rsl-wide .widget a:hover{color:#B5562F}
 @media (max-width:768px){body.rsl-on .rsl-wide .widget{padding:36px 20px 80px!important}}
+
+/* 문의 입력폼 */
+body.rsl-on .rsl-wide .form-widget{background:#fff;border:1px solid #DCD6CB;padding:48px 56px 56px!important;margin-top:8px!important;margin-bottom:110px!important;max-width:1120px}
+body.rsl-on .rsl-wide .form-widget .control-label{font-size:14px!important;font-weight:600!important;color:#22272A!important;margin-bottom:8px!important}
+body.rsl-on .rsl-wide .form-widget .form-group{margin-bottom:26px!important}
+body.rsl-on .rsl-wide .form-widget .form-control{background:#F5F3EF!important;border:1px solid #DCD6CB!important;border-radius:0!important;height:48px!important;padding:0 14px!important;font-size:15px!important;color:#22272A!important;box-shadow:none!important}
+body.rsl-on .rsl-wide .form-widget textarea.form-control{height:160px!important;padding:12px 14px!important}
+body.rsl-on .rsl-wide .form-widget .form-control:focus{border-color:#B5562F!important;background:#fff!important}
+body.rsl-on .rsl-wide .form-widget ._input_form_submit{min-width:220px;height:54px;line-height:54px!important;padding:0 32px!important;font-size:15px!important;font-weight:700!important;letter-spacing:.02em;border-radius:0!important;background:#22272A!important;border-color:#22272A!important}
+body.rsl-on .rsl-wide .form-widget ._input_form_submit:hover{background:#B5562F!important;border-color:#B5562F!important}
+@media (max-width:768px){body.rsl-on .rsl-wide .form-widget{padding:28px 20px 32px!important;margin:0 20px 70px!important;width:auto}body.rsl-on .rsl-wide .form-widget ._input_form_submit{width:100%}}
