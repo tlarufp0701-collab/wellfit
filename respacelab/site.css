@@ -562,7 +562,7 @@ html .rsl .ct-note{max-width:760px;margin:0 auto;font-size:16px;line-height:1.8;
 html body.rsl-on .form-widget{max-width:760px!important;margin-left:auto!important;margin-right:auto!important}
 html body.rsl-on .form-widget .phonenumber_wrap{display:flex;align-items:center;gap:10px;max-width:420px}
 html body.rsl-on .form-widget .phonenumber_wrap input{flex:1 1 0;width:auto!important;min-width:0}
-html body.rsl-on .form-widget textarea.rsl-oneline{height:52px!important;min-height:52px!important;resize:none!important;overflow:hidden!important;white-space:nowrap;line-height:28px!important}
+html body.rsl-on .rsl-wide .form-widget textarea.form-control.rsl-oneline{height:52px!important;min-height:52px!important;resize:none!important;overflow:hidden!important;white-space:nowrap;line-height:28px!important;padding:12px 14px!important}
 
 @media (max-width:1024px){
  html .hm-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
