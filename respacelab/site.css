@@ -464,7 +464,7 @@ html .cp-loc .map iframe{width:100%;height:100%;min-height:420px;border:0;filter
 /* 아임웹 기본 .num 배지(분홍 네모) 제거 → 세모 마커 */
 html .rsl .rsl-step .num{width:auto!important;height:auto!important;min-width:0!important;background:none!important;border-radius:0!important;text-align:left!important;display:flex!important;align-items:center;gap:14px;padding:0!important}
 html .rsl .rsl-step .num:before{content:"";flex:none;width:0;height:0;border-style:solid;border-width:7px 0 7px 12px;border-color:transparent transparent transparent #C9A97E}
-html .rsl .hm-step .num:before{content:"";display:inline-block;width:0;height:0;border-style:solid;border-width:6px 0 6px 10px;border-color:transparent transparent transparent #C9A97E;margin-right:12px;vertical-align:middle}
+html .rsl .hm-step .idx:before{content:"";display:inline-block;width:0;height:0;border-style:solid;border-width:6px 0 6px 10px;border-color:transparent transparent transparent #C9A97E;margin-right:12px;vertical-align:middle}
 
 /* 글자 드래그·선택 금지 (입력칸 제외) */
 html body.rsl-on,html body.rsl-on *{-webkit-user-select:none;-moz-user-select:none;user-select:none;-webkit-touch-callout:none}
@@ -526,7 +526,7 @@ html .hm-dark .rsl-eyebrow{color:#C8B596!important}
 html .hm-dark .hm-more{color:#fff!important;border-color:#fff}
 html .hm-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}
 html .hm-step{border-top:1px solid rgba(255,255,255,.2);padding-top:30px}
-html .hm-step .num{font-size:15px;font-weight:500;letter-spacing:.1em;color:rgba(255,255,255,.6)}
+html .hm-step .idx{font-size:15px;font-weight:500;letter-spacing:.1em;color:rgba(255,255,255,.6)}
 html .hm-step h3{margin-top:22px;font-size:22px;font-weight:700;color:#fff;font-family:'Pretendard Variable',Pretendard,sans-serif}
 html .hm-step p{margin-top:12px;font-size:15px;line-height:1.75;color:rgba(255,255,255,.62)}
 html .hm-band{position:relative;background:#15181a center/cover no-repeat;color:#fff;text-align:center}
@@ -589,3 +589,4 @@ html body.rsl-on .form-widget textarea.rsl-oneline{height:52px!important;min-hei
  html .rsl .pd-info h1{font-size:26px}
  html .pd-imgs{gap:10px}
 }
+html body.rsl-lock .rsl-mainfab{display:none!important}

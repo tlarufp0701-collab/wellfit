@@ -69,7 +69,7 @@
           [['01','사업성 검토','업종·상권·객단가·좌석·운영구조를 기준으로 예상매출과 비용 구조를 검토합니다.'],
            ['02','F&amp;B 전문가 컨설팅','프랜차이즈·F&amp;B 현장 경험을 가진 전문가의 운영 관점을 반영합니다.'],
            ['03','공간 전략','동선·좌석·주방·대기·브랜딩을 매출 구조에 맞춰 설계합니다.'],
-           ['04','디자인 &amp; 시공','콘셉트 디자인부터 설계·견적·시공·아웃테리어까지 일관되게 실행합니다.']].map(function(s){ return '<div class="hm-step"><span class="num">'+s[0]+'</span><h3>'+s[1]+'</h3><p>'+s[2]+'</p></div>'; }).join('')+
+           ['04','디자인 &amp; 시공','콘셉트 디자인부터 설계·견적·시공·아웃테리어까지 일관되게 실행합니다.']].map(function(s){ return '<div class="hm-step"><span class="idx">'+s[0]+'</span><h3>'+s[1]+'</h3><p>'+s[2]+'</p></div>'; }).join('')+
           '</div></div></section>'+
         '<section class="hm-band" style="background-image:url(\''+IMG+'myongji_04.jpg\')"><div class="rsl-inner"><h2>내 공간도 이렇게 바꿀 수 있을까요?</h2><p>업종·상권·예산을 알려주시면 사업성 검토부터 함께 살펴봅니다.</p><a class="rsl-btn light" href="/contact">상담 문의하기</a></div></section>';
       var anc=document.getElementById('doz_footer_wrap');
