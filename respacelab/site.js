@@ -1,6 +1,6 @@
 (function(){
   if(window.__rslInit) return; window.__rslInit=true;
-  var LOGO='https://cdn.imweb.me/thumbnail/20260322/0015c1d8aa28c.png';
+  var LOGO='https://cdn.jsdelivr.net/gh/tlarufp0701-collab/wellfit@0047d0b66cceaf8faa9cf513cc162aa692061d48/respacelab/logo_color.png';
   var IMG='https://cdn.jsdelivr.net/gh/tlarufp0701-collab/wellfit@b9707b53f3ccc54c4f39f27f4bfab0f443d5bbe4/respacelab/';
   var MENU=[['GongJaeyeon','/gongjaeyeon','회사소개'],['Projects','/projects','현장사례'],['Contact','/contact','문의하기']];
   var STAFF='/live'; /* 임직원 전용: 비로그인 시 아임웹 로그인 화면으로 이동 */
